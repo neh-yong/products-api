@@ -1,0 +1,14 @@
+@startuml
+class Product {
+    -{static} instanceCount: int
+    -id: int
+    -name: String
+    -qty: int
+    -unitPrice: Double
+    +getId(): int
+    +getName(): String
+    +getQty(): int
+    +getUnitPrice(): Double
+    +calculateTotal(): Double
+    +{static}getInstanceCount(): int
+}
